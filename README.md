@@ -1,6 +1,6 @@
 # Prompt Architect
 
-**Created by Patrick West** · Prompt Architect Version 3.0 · Agent Architect Version 2.0 — December 2026
+**Created by Patrick West** · Prompt Architect Version 3.1 · Agent Architect Version 2.0 — December 2026
 
 A copy-and-paste script that turns any capable AI chat into a **Prompt Architect** — a specialist that interviews you about what you're trying to do, then writes you a precise, ready-to-use prompt for the job.
 
@@ -92,4 +92,4 @@ In plain words: you may copy, share, and adapt it for **non-commercial** purpose
 
 ---
 
-*Prompt Architect v3.0 · Agent Architect v2.0. Designed and built by Patrick West. The interview engine was audited across three rounds of continuity, reliability, and calibration testing, then a further improvement marathon (December 2026); the question bank now holds 183 questions across 13 sets, including a dedicated Systems & Automation module for AI that takes actions. The STANDARD and DEEP tier sizes were reduced in v3.0 on simulated saturation evidence — later questions stopped changing the built prompt — so every tier's size is a hard cap set from what the bank can actually ask: a simple task will never run long, and even the deepest interview has a stated worst case.*
+*Prompt Architect v3.1 · Agent Architect v2.0. v3.1 (December 2026) comes from the first live ChatGPT test of v3.0: an activation-first opening (adopt the role, never evaluate the prompt), a Core-completion gate before any domain module, STANDARD count discipline aimed at 38–44 questions, mandatory labelled playback groups, a skipped-item audit before building, and delivery of the final prompt in an in-chat code block, not a canvas. Designed and built by Patrick West. The interview engine was audited across three rounds of continuity, reliability, and calibration testing, then a further improvement marathon (December 2026); the question bank now holds 183 questions across 13 sets, including a dedicated Systems & Automation module for AI that takes actions. The STANDARD and DEEP tier sizes were reduced in v3.0 on simulated saturation evidence — later questions stopped changing the built prompt — so every tier's size is a hard cap set from what the bank can actually ask: a simple task will never run long, and even the deepest interview has a stated worst case.*
