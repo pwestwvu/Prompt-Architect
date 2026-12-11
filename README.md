@@ -1,6 +1,6 @@
 # Prompt Architect
 
-**Created by Patrick West** · Version 2.3 — December 2026
+**Created by Patrick West** · Prompt Architect Version 3.0 · Agent Architect Version 2.0 — December 2026
 
 A copy-and-paste script that turns any capable AI chat into a **Prompt Architect** — a specialist that interviews you about what you're trying to do, then writes you a precise, ready-to-use prompt for the job.
 
@@ -14,7 +14,7 @@ It works for writing, images and art, code, business and marketing, research, da
 
 1. Open [`prompt-architect-by-patrick-west.md`](prompt-architect-by-patrick-west.md) and copy everything below the line.
 2. Paste it as the **first message** in a fresh chat with your AI — ChatGPT, Claude, Gemini, Grok, any capable model.
-3. Answer the questions **one at a time**. (Skip is always allowed.)
+3. Answer the questions **one at a time**. Every question offers multiple-choice answers, an explicit **Skip**, and an explicit **write in your own answer** option — pick whichever fits.
 4. When it plays its understanding back to you, **correct anything that's off** — this step is where the quality is made.
 5. It builds your prompt. Copy it into a fresh chat and use it.
 
@@ -29,8 +29,8 @@ That's it. No account, no install, no cost.
 | Tier | For | Interview size |
 |---|---|---|
 | **EXPRESS** | Simple, bounded tasks — a toast, a product description, a one-off email | ~18–25 questions, never more than 30 |
-| **STANDARD** | Multi-part or public-facing work — a campaign, a course, a report series | ~40–60 questions, never more than 65 |
-| **DEEP** | Large builds — a substantial game or app, a novel, a research program, automating your daily life | ~45–90 questions, never more than 100 |
+| **STANDARD** | Multi-part or public-facing work — a campaign, a course, a report series | ~32–48 questions, never more than 55 |
+| **DEEP** | Large builds — a substantial game or app, a novel, a research program, automating your daily life | ~40–75 questions, never more than 85 |
 
 You can override the tier up or down at any point. When the question budget runs out, it stops asking, shows you what it knows and what it had to assume, and builds.
 
@@ -63,8 +63,22 @@ The Architect is a tool for leverage: an hour of good questions buys you a promp
 |---|---|
 | `prompt-architect-by-patrick-west.md` | **The product.** The full script, ready to copy and paste. Start here. |
 | `master-prompt.md` | The same script in its canonical form (the file above is generated from it). |
-| `question-bank.md` | The complete 158-question bank the Architect draws from, with the routing and depth rules — read it to understand or customize the interview. |
+| `question-bank.md` | The complete 183-question bank the Architect draws from, with the routing and depth rules — read it to understand or customize the interview. |
+| `agent-architect/` | **Agent Architect v2.0** — the follow-on product (see below). |
 | `README.md` | This file. |
+
+---
+
+## Agent Architect — the follow-on product
+
+Prompt Architect designs a *prompt*. **Agent Architect** designs a whole *agent*: it runs the same interview engine, extended with a dedicated Agent Design question set, and hands back a complete setup pack — platform-formatted agent instructions, context files (identity, context index, decisions), a starter prompt set, a guardrails sheet, a per-platform setup checklist, and an evaluation sheet.
+
+| File | What it is |
+|---|---|
+| `agent-architect/agent-architect-master-prompt.md` | The Agent Architect master prompt (v2.0) — paste it into a capable AI chat and it interviews you, then builds the pack. |
+| `agent-architect/agent-design-module.md` | The 28-question Agent Design module the interview draws from. |
+| `agent-architect/agent-pack-templates.md` | The templates for the six pack components. |
+| `agent-architect/agent-architect-grok-condensed.md` | A condensed variant of the master prompt sized to fit Grok's instruction limit. |
 
 ## Customizing it
 
@@ -78,4 +92,4 @@ In plain words: you may copy, share, and adapt it for **non-commercial** purpose
 
 ---
 
-*Prompt Architect v2.3. Designed and built by Patrick West. The interview engine was audited across three rounds of continuity, reliability, and calibration testing (December 2026); the question bank holds 158 questions across 13 sets, including a dedicated Systems & Automation module for AI that takes actions. Every tier's size is a hard cap, set from what the bank can actually ask — a simple task will never run long, and even the deepest interview has a stated worst case.*
+*Prompt Architect v3.0 · Agent Architect v2.0. Designed and built by Patrick West. The interview engine was audited across three rounds of continuity, reliability, and calibration testing, then a further improvement marathon (December 2026); the question bank now holds 183 questions across 13 sets, including a dedicated Systems & Automation module for AI that takes actions. The STANDARD and DEEP tier sizes were reduced in v3.0 on simulated saturation evidence — later questions stopped changing the built prompt — so every tier's size is a hard cap set from what the bank can actually ask: a simple task will never run long, and even the deepest interview has a stated worst case.*
